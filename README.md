@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # Crystal-Clear-Oracle-SQL
 
@@ -14,7 +14,7 @@
 ![GitHub Forks](https://img.shields.io/github/forks/smbasha-fsdev/6.02-Crystal-Clear-Oracle-SQL?style=flat-square)
 ![License](https://img.shields.io/github/license/smbasha-fsdev/6.02-Crystal-Clear-Oracle-SQL?style=flat-square)
 
-**Learn SQL â€¢ Practice SQL â€¢ Understand SQL â€¢ Solve SQL Problems**
+**Learn SQL • Practice SQL • Understand SQL • Solve SQL Problems**
 
 A structured Oracle SQL learning, practice, revision, and interview preparation repository.
 
@@ -22,7 +22,7 @@ A structured Oracle SQL learning, practice, revision, and interview preparation 
 
 ---
 
-## ðŸ“Œ About
+## 📌 About
 
 **Crystal-Clear-Oracle-SQL** is a structured and comprehensive Oracle SQL learning repository created to provide a clear learning path from **database fundamentals to advanced SQL querying, database design, normalization, database objects, best practices, and interview preparation**.
 
@@ -45,27 +45,27 @@ Instead of treating SQL as a collection of memorized queries, this repository fo
 
 ```text
 Requirement
-    â†“
+    ↓
 Understand the Problem
-    â†“
+    ↓
 Identify Required Data
-    â†“
+    ↓
 Identify Tables
-    â†“
+    ↓
 Identify Relationships
-    â†“
+    ↓
 Build SQL Logic
-    â†“
+    ↓
 Write Query
-    â†“
+    ↓
 Execute & Verify
-    â†“
+    ↓
 Optimize & Explain
 ```
 
 ---
 
-## ðŸŽ¯ Objectives
+## 🎯 Objectives
 
 The main objectives of this repository are to:
 
@@ -88,7 +88,7 @@ The main objectives of this repository are to:
 
 ---
 
-# ðŸ“š Complete Course Coverage
+# 📚 Complete Course Coverage
 
 ## 01. Introduction
 
@@ -193,9 +193,9 @@ Recommended execution order:
 
 ```text
 01-DEPT.sql
-     â†“
+     ↓
 02-EMP.sql
-     â†“
+     ↓
 03-J_GRADE.sql
 ```
 
@@ -307,7 +307,7 @@ Topics include:
 
 ---
 
-# ðŸ”— 13. Joins
+# 🔗 13. Joins
 
 Learn how to retrieve related information from multiple tables.
 
@@ -328,33 +328,33 @@ Topics include:
 
 ---
 
-# ðŸ§¾ 14. SQL Commands
+# 🧾 14. SQL Commands
 
 Understand the major categories of SQL commands.
 
-## DDL â€” Data Definition Language
+## DDL — Data Definition Language
 
 - `CREATE`
 - `ALTER`
 - `TRUNCATE`
 - `DROP`
 
-## DML â€” Data Manipulation Language
+## DML — Data Manipulation Language
 
 - `INSERT`
 - `UPDATE`
 - `DELETE`
 
-## DQL â€” Data Query Language
+## DQL — Data Query Language
 
 - `SELECT`
 
-## DCL â€” Data Control Language
+## DCL — Data Control Language
 
 - `GRANT`
 - `REVOKE`
 
-## TCL â€” Transaction Control Language
+## TCL — Transaction Control Language
 
 - `COMMIT`
 - `ROLLBACK`
@@ -362,13 +362,13 @@ Understand the major categories of SQL commands.
 
 ---
 
-# ðŸ§® 15. Miscellaneous Queries
+# 🧮 15. Miscellaneous Queries
 
 This section provides additional SQL query practice and helps strengthen query-writing and problem-solving skills.
 
 ---
 
-# ðŸ—„ï¸ 16. Database Objects
+# 🗄️ 16. Database Objects
 
 Learn important Oracle database objects and their practical usage.
 
@@ -421,7 +421,7 @@ Learn important Oracle database objects and their practical usage.
 
 ---
 
-# ðŸ—ï¸ 17. ER Diagram
+# 🏗️ 17. ER Diagram
 
 Learn how databases can be represented visually using Entity-Relationship diagrams.
 
@@ -437,7 +437,7 @@ Topics include:
 
 ---
 
-# ðŸ—ºï¸ 18. ER Schema
+# 🗺️ 18. ER Schema
 
 Learn how ER concepts are represented as a database schema.
 
@@ -454,7 +454,7 @@ Topics include:
 
 ---
 
-# ðŸ§© 19. Normalisation in Oracle SQL
+# 🧩 19. Normalisation in Oracle SQL
 
 A complete normalization section covering database design from fundamentals through advanced normal forms.
 
@@ -484,10 +484,10 @@ A complete normalization section covering database design from fundamentals thro
 - Partial Dependency
 - Transitive Dependency
 
-## 19.4 First Normal Form â€” 1NF
+## 19.4 First Normal Form — 1NF
 
 ```text
-1NF â†’ Atomic Values
+1NF → Atomic Values
 ```
 
 Focus:
@@ -496,10 +496,10 @@ Focus:
 - No repeating groups
 - One value per cell
 
-## 19.5 Second Normal Form â€” 2NF
+## 19.5 Second Normal Form — 2NF
 
 ```text
-2NF â†’ Remove Partial Dependency
+2NF → Remove Partial Dependency
 ```
 
 Focus:
@@ -509,10 +509,10 @@ Focus:
 - Partial functional dependency
 - Full functional dependency
 
-## 19.6 Third Normal Form â€” 3NF
+## 19.6 Third Normal Form — 3NF
 
 ```text
-3NF â†’ Remove Transitive Dependency
+3NF → Remove Transitive Dependency
 ```
 
 Focus:
@@ -524,7 +524,7 @@ Focus:
 ## 19.7 BCNF
 
 ```text
-BCNF â†’ Every Determinant Must Be a Super Key
+BCNF → Every Determinant Must Be a Super Key
 ```
 
 Focus:
@@ -534,10 +534,10 @@ Focus:
 - Determinants
 - Functional dependencies
 
-## 19.8 Fourth Normal Form â€” 4NF
+## 19.8 Fourth Normal Form — 4NF
 
 ```text
-4NF â†’ Multivalued Dependency
+4NF → Multivalued Dependency
 ```
 
 Focus:
@@ -546,10 +546,10 @@ Focus:
 - Independent multi-valued relationships
 - Decomposition
 
-## 19.9 Fifth Normal Form â€” 5NF
+## 19.9 Fifth Normal Form — 5NF
 
 ```text
-5NF â†’ Join Dependency
+5NF → Join Dependency
 ```
 
 Focus:
@@ -574,17 +574,17 @@ A complete progression through:
 
 ```text
 Unnormalized Form
-       â†“
+       ↓
 1NF
-       â†“
+       ↓
 2NF
-       â†“
+       ↓
 3NF
-       â†“
+       ↓
 BCNF
-       â†“
+       ↓
 4NF
-       â†“
+       ↓
 5NF
 ```
 
@@ -615,17 +615,17 @@ A final revision of the complete normalization section.
 ### Quick Memory
 
 ```text
-1NF   â†’ ATOMIC
-2NF   â†’ PARTIAL
-3NF   â†’ TRANSITIVE
-BCNF  â†’ SUPER KEY
-4NF   â†’ MULTIVALUED
-5NF   â†’ JOIN
+1NF   → ATOMIC
+2NF   → PARTIAL
+3NF   → TRANSITIVE
+BCNF  → SUPER KEY
+4NF   → MULTIVALUED
+5NF   → JOIN
 ```
 
 ---
 
-# âœ¨ 20. Best Practices in Oracle SQL
+# ✨ 20. Best Practices in Oracle SQL
 
 The final section focuses on writing SQL that is clear, maintainable, understandable, and efficient.
 
@@ -656,59 +656,59 @@ Topics include:
 
 ---
 
-# ðŸ§­ Learning Roadmap
+# 🧭 Learning Roadmap
 
 Follow this roadmap to build Oracle SQL knowledge progressively, starting with database fundamentals and moving toward advanced querying and interview preparation.
 
 ```text
 Database Fundamentals
-       â†“
+       ↓
 Oracle SQL Fundamentals
-       â†“
+       ↓
 Data Types
-       â†“
+       ↓
 Data Retrieval
-       â†“
+       ↓
 Case Sensitivity
-       â†“
+       ↓
 Constraints
-       â†“
+       ↓
 Sample Tables
-       â†“
+       ↓
 Operators
-       â†“
+       ↓
 ORDER BY
-       â†“
+       ↓
 Functions
-       â†“
+       ↓
 GROUP BY
-       â†“
+       ↓
 HAVING
-       â†“
+       ↓
 Subqueries
-       â†“
+       ↓
 Joins
-       â†“
+       ↓
 SQL Commands
-       â†“
+       ↓
 Miscellaneous Queries
-       â†“
+       ↓
 Database Objects
-       â†“
+       ↓
 ER Diagram
-       â†“
+       ↓
 ER Schema
-       â†“
+       ↓
 Normalization
-       â†“
+       ↓
 Best Practices
-       â†“
+       ↓
 Interview Preparation
 ```
 
 ---
 
-# ðŸ’» SQL Problem-Solving Approach
+# 💻 SQL Problem-Solving Approach
 
 One of the major goals of this repository is to develop the ability to solve SQL problems independently.
 
@@ -716,35 +716,35 @@ For any SQL problem, follow a systematic approach:
 
 ```text
 1. Read the Question
-         â†“
+         ↓
 2. Understand What Is Required
-         â†“
+         ↓
 3. Identify the Expected Output
-         â†“
+         ↓
 4. Identify Required Tables
-         â†“
+         ↓
 5. Identify Table Relationships
-         â†“
+         ↓
 6. Identify Conditions
-         â†“
+         ↓
 7. Decide Whether JOIN Is Required
-         â†“
+         ↓
 8. Decide Whether GROUP BY Is Required
-         â†“
+         ↓
 9. Decide Whether HAVING Is Required
-         â†“
+         ↓
 10. Decide Whether a Subquery Is Required
-         â†“
+         ↓
 11. Build the Query
-         â†“
+         ↓
 12. Execute the Query
-         â†“
+         ↓
 13. Check the Output
-         â†“
+         ↓
 14. Debug if Necessary
-         â†“
+         ↓
 15. Optimize
-         â†“
+         ↓
 16. Explain the Logic
 ```
 
@@ -752,13 +752,13 @@ For any SQL problem, follow a systematic approach:
 
 ```text
 Question
-   â†“
+   ↓
 Logic
-   â†“
+   ↓
 SQL
-   â†“
+   ↓
 Output
-   â†“
+   ↓
 Explanation
 ```
 
@@ -766,7 +766,7 @@ The objective is not just to write a query but also to understand its execution 
 
 ---
 
-# ðŸŽ¯ Interview Preparation
+# 🎯 Interview Preparation
 
 The repository focuses on SQL concepts and practical problems commonly useful for technical interviews.
 
@@ -795,25 +795,25 @@ Practice writing SQL queries for the following problems:
 
 ---
 
-# ðŸ§  How to Represent SQL Knowledge in an Interview
+# 🧠 How to Represent SQL Knowledge in an Interview
 
 When explaining a SQL problem, follow this approach:
 
 ```text
 Understand the Requirement
-         â†“
+         ↓
 Identify the Tables
-         â†“
+         ↓
 Identify the Relationship
-         â†“
+         ↓
 Identify Conditions
-         â†“
+         ↓
 Choose the SQL Concept
-         â†“
+         ↓
 Write the Query
-         â†“
+         ↓
 Explain Each Clause
-         â†“
+         ↓
 Explain the Result
 ```
 
@@ -830,7 +830,7 @@ A strong SQL interview answer should demonstrate:
 
 ---
 
-# ðŸ—ƒï¸ Sample Database
+# 🗃️ Sample Database
 
 The repository provides reusable SQL scripts for query practice.
 
@@ -838,18 +838,18 @@ The repository provides reusable SQL scripts for query practice.
 
 ```text
 DEPT
- â”‚
- â””â”€â”€ DEPT_ID
-         â”‚
-         â”‚
-         â†“
+ │
+ └── DEPT_ID
+         │
+         │
+         ↓
         EMP
-         â”‚
-         â””â”€â”€ DEPT_ID
+         │
+         └── DEPT_ID
 
 J_GRADE
- â”‚
- â””â”€â”€ Salary Grade Information
+ │
+ └── Salary Grade Information
 ```
 
 ### Main Tables
@@ -873,7 +873,7 @@ These tables support practical exercises involving:
 
 ---
 
-# ðŸ› ï¸ Tools & Technologies
+# 🛠️ Tools & Technologies
 
 The repository focuses on Oracle SQL and database-related learning.
 
@@ -900,7 +900,7 @@ The repository focuses on Oracle SQL and database-related learning.
 
 ---
 
-# ðŸš€ How to Use This Repository
+# 🚀 How to Use This Repository
 
 Follow these steps to start learning and practicing Oracle SQL.
 
@@ -948,49 +948,49 @@ For every topic, follow this learning cycle:
 
 ```text
 Read
- â†“
+ ↓
 Understand
- â†“
+ ↓
 Execute
- â†“
+ ↓
 Modify
- â†“
+ ↓
 Experiment
- â†“
+ ↓
 Solve
- â†“
+ ↓
 Revise
 ```
 
 ---
 
-# ðŸ“– Recommended Learning Method
+# 📖 Recommended Learning Method
 
 Follow this systematic learning approach to understand each SQL concept thoroughly.
 
 ```text
 Read the Concept
-       â†“
+       ↓
 Understand the Definition
-       â†“
+       ↓
 Learn the Rules
-       â†“
+       ↓
 Study the Syntax
-       â†“
+       ↓
 Study Examples
-       â†“
+       ↓
 Execute Queries
-       â†“
+       ↓
 Observe Output
-       â†“
+       ↓
 Modify Queries
-       â†“
+       ↓
 Experiment
-       â†“
+       ↓
 Solve Without Assistance
-       â†“
+       ↓
 Explain the Solution
-       â†“
+       ↓
 Revise
 ```
 
@@ -1000,7 +1000,7 @@ Revise
 
 ---
 
-# ðŸ“Š Repository Statistics
+# 📊 Repository Statistics
 
 The following table summarizes the repository's documented learning coverage.
 
@@ -1010,8 +1010,8 @@ The following table summarizes the repository's documented learning coverage.
 | Markdown Documents | 140 |
 | SQL Scripts | 3 |
 | Main Practice Tables | 3 |
-| Normal Forms | 1NF â†’ 5NF + BCNF |
-| SQL Level | Beginner â†’ Advanced |
+| Normal Forms | 1NF → 5NF + BCNF |
+| SQL Level | Beginner → Advanced |
 | Database Objects | 6 Major Categories |
 | Interview Preparation | Included |
 | Database Design | Included |
@@ -1019,33 +1019,33 @@ The following table summarizes the repository's documented learning coverage.
 
 ---
 
-# ðŸ‘¥ Who Is This Repository For?
+# 👥 Who Is This Repository For?
 
 This repository is designed for different types of Oracle SQL learners.
 
-### ðŸŽ“ Students
+### 🎓 Students
 
 Students who want to build Oracle SQL knowledge from fundamentals.
 
-### ðŸ’» Developers
+### 💻 Developers
 
 Developers who want to strengthen their SQL and database skills.
 
-### ðŸ§‘â€ðŸ’¼ Job Seekers
+### 🧑‍💼 Job Seekers
 
 Candidates preparing for SQL and database interview questions.
 
-### ðŸ”„ Learners Revising SQL
+### 🔄 Learners Revising SQL
 
 Anyone who wants a structured Oracle SQL revision path.
 
-### ðŸ—„ï¸ Database Learners
+### 🗄️ Database Learners
 
 Learners interested in database design, relationships, ER diagrams, and normalization.
 
 ---
 
-# â­ Why Crystal-Clear-Oracle-SQL?
+# ⭐ Why Crystal-Clear-Oracle-SQL?
 
 This repository brings together multiple aspects of SQL learning in one organized resource.
 
@@ -1073,91 +1073,91 @@ The focus is on developing **understanding and problem-solving ability**, rather
 
 ---
 
-# ðŸ“Œ Key Learning Map
+# 📌 Key Learning Map
 
 The following map provides a high-level overview of the major learning areas covered in this repository.
 
 ```text
 SQL Fundamentals
-       â”‚
-       â”œâ”€â”€ Data Types
-       â”œâ”€â”€ Data Retrieval
-       â”œâ”€â”€ Operators
-       â”œâ”€â”€ ORDER BY
-       â””â”€â”€ Functions
-       â”‚
-       â†“
+       │
+       ├── Data Types
+       ├── Data Retrieval
+       ├── Operators
+       ├── ORDER BY
+       └── Functions
+       │
+       ↓
 
 Data Analysis
-       â”‚
-       â”œâ”€â”€ GROUP BY
-       â””â”€â”€ HAVING
-       â”‚
-       â†“
+       │
+       ├── GROUP BY
+       └── HAVING
+       │
+       ↓
 
 Advanced Querying
-       â”‚
-       â”œâ”€â”€ Subqueries
-       â””â”€â”€ Joins
-       â”‚
-       â†“
+       │
+       ├── Subqueries
+       └── Joins
+       │
+       ↓
 
 Database Management
-       â”‚
-       â”œâ”€â”€ DDL
-       â”œâ”€â”€ DML
-       â”œâ”€â”€ DQL
-       â”œâ”€â”€ DCL
-       â””â”€â”€ TCL
-       â”‚
-       â†“
+       │
+       ├── DDL
+       ├── DML
+       ├── DQL
+       ├── DCL
+       └── TCL
+       │
+       ↓
 
 Database Objects
-       â”‚
-       â”œâ”€â”€ Views
-       â”œâ”€â”€ Indexes
-       â”œâ”€â”€ Procedures
-       â”œâ”€â”€ Triggers
-       â”œâ”€â”€ Sequences
-       â””â”€â”€ Synonyms
-       â”‚
-       â†“
+       │
+       ├── Views
+       ├── Indexes
+       ├── Procedures
+       ├── Triggers
+       ├── Sequences
+       └── Synonyms
+       │
+       ↓
 
 Database Design
-       â”‚
-       â”œâ”€â”€ ER Diagram
-       â”œâ”€â”€ ER Schema
-       â”œâ”€â”€ Keys
-       â””â”€â”€ Relationships
-       â”‚
-       â†“
+       │
+       ├── ER Diagram
+       ├── ER Schema
+       ├── Keys
+       └── Relationships
+       │
+       ↓
 
 Normalization
-       â”‚
-       â”œâ”€â”€ 1NF
-       â”œâ”€â”€ 2NF
-       â”œâ”€â”€ 3NF
-       â”œâ”€â”€ BCNF
-       â”œâ”€â”€ 4NF
-       â””â”€â”€ 5NF
-       â”‚
-       â†“
+       │
+       ├── 1NF
+       ├── 2NF
+       ├── 3NF
+       ├── BCNF
+       ├── 4NF
+       └── 5NF
+       │
+       ↓
 
 Interview Preparation
-       â”‚
-       â”œâ”€â”€ Difficult Queries
-       â”œâ”€â”€ Common Patterns
-       â”œâ”€â”€ Query Explanation
-       â””â”€â”€ Problem Solving
-       â”‚
-       â†“
+       │
+       ├── Difficult Queries
+       ├── Common Patterns
+       ├── Query Explanation
+       └── Problem Solving
+       │
+       ↓
 
 Best Practices
 ```
 
 ---
 
-# ðŸ¤ Contributing
+# 🤝 Contributing
 
 Contributions are welcome! If you find an issue or have an idea to improve this repository, feel free to contribute.
 
@@ -1178,17 +1178,17 @@ Follow these steps to contribute:
 
 ```text
 1. Fork the Repository
-          â†“
+          ↓
 2. Create a New Branch
-          â†“
+          ↓
 3. Make Your Changes
-          â†“
+          ↓
 4. Test Your Changes
-          â†“
+          ↓
 5. Commit Your Changes
-          â†“
+          ↓
 6. Push Your Branch
-          â†“
+          ↓
 7. Create a Pull Request
 ```
 
@@ -1196,11 +1196,11 @@ Every meaningful contribution helps improve the learning experience for everyone
 
 ---
 
-# ðŸ’– Support This Project
+# 💖 Support This Project
 
 If you find this repository useful:
 
-- Give this repository a â­ Star.
+- Give this repository a ⭐ Star.
 - Fork the repository.
 - Share it with other SQL learners.
 - Provide feedback and suggestions.
@@ -1210,7 +1210,7 @@ Your support and contributions are greatly appreciated!
 
 ---
 
-# ðŸ“œ License
+# 📜 License
 
 This project is licensed under the **MIT License**.
 
@@ -1220,13 +1220,13 @@ See the [LICENSE](LICENSE) file for more information.
 
 ---
 
-# ðŸ‘¨â€ðŸ’» Author
+# 👨‍💻 Author
 
 **Shaik Mahaboob Basha**
 
-- ðŸŽ“ Education: B.Tech in Electronics & Communication Engineering
-- ðŸ’» Career Focus: Aspiring Java Full Stack Developer
-- ðŸ“š Interests: Software Development, Programming, Databases, and Continuous Learning
+- 🎓 Education: B.Tech in Electronics & Communication Engineering
+- 💻 Career Focus: Aspiring Java Full Stack Developer
+- 📚 Interests: Software Development, Programming, Databases, and Continuous Learning
 
 I created this repository as part of my learning journey to understand Oracle SQL concepts, strengthen database fundamentals, practice SQL queries, and improve problem-solving skills.
 
@@ -1234,7 +1234,7 @@ The goal is to organize learning materials in a structured way that can also hel
 
 ---
 
-# ðŸŒ Connect With Me
+# 🌐 Connect With Me
 
 <p align="center">
 
@@ -1266,7 +1266,7 @@ https://github.com/smbasha-fsdev/6.02-Crystal-Clear-Oracle-SQL
 
 ---
 
-# ðŸ§  Final Learning Philosophy
+# 🧠 Final Learning Philosophy
 
 Learning SQL is not just about remembering commands or writing queries. It is about understanding data, developing logical thinking, solving problems, and explaining solutions clearly.
 
@@ -1274,23 +1274,23 @@ Follow this continuous learning cycle:
 
 ```text
 Learn Concept
-      â†“
+      ↓
 Understand Logic
-      â†“
+      ↓
 Write Query
-      â†“
+      ↓
 Execute
-      â†“
+      ↓
 Analyze
-      â†“
+      ↓
 Modify
-      â†“
+      ↓
 Solve New Problems
-      â†“
+      ↓
 Explain
-      â†“
+      ↓
 Revise
-      â†“
+      ↓
 Improve
 ```
 
@@ -1300,9 +1300,9 @@ Improve
 
 <p align="center">
 
-# ðŸš€ Keep Learning. Keep Practicing. Keep Growing.
+# 🚀 Keep Learning. Keep Practicing. Keep Growing.
 
-### Learn SQL Today â€¢ Practice Every Day â€¢ Build Strong Problem-Solving Skills
+### Learn SQL Today • Practice Every Day • Build Strong Problem-Solving Skills
 
 ### Build a Better Tomorrow!
 
@@ -1312,7 +1312,7 @@ Improve
 
 <p align="center">
 
-**â­ If you find this repository helpful, don't forget to give it a star! â­**
+**⭐ If you find this repository helpful, don't forget to give it a star! ⭐**
 
 </p>
 
@@ -1320,7 +1320,7 @@ Improve
 
 **Crystal-Clear-Oracle-SQL**
 
-*Learn SQL â€¢ Practice SQL â€¢ Understand SQL â€¢ Solve SQL Problems*
+*Learn SQL • Practice SQL • Understand SQL • Solve SQL Problems*
 
 </p>
 
